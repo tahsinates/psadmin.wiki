@@ -7,6 +7,9 @@ Be sure to check out our Composer Videos. Watch the latest Composer video on usi
 
 Composer is included in a Platform solution package for Business Optimization. Contact your Genesys representative for more information.
 
+
+
+
 Create Routing Applications with Composer
 
 Composer is the present and future application for creating Genesys Enterprise routing applications (as well as voice applications for GVP). There are many reasons to create your routing applications in Composer.
